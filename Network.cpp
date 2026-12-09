@@ -276,12 +276,50 @@ void Network::degreesOfSeparation(const std::string& a, const std::string& b) co
 void Network::suggestFriends(const std::string& name) const {
     int person = indexOf(name);
     
-    if (indexOf(name) == -1 ) {
+    if (person == -1 ) {
         std::cout << "Error: " << name << " is not in the network." << std::endl;
         return;
     }
     
+    int n = graph_.numVertices();
+    int* mutual = new int[n];
+
+    for (int v = 0; v < n; v++) {
+        mutual[v] = 0;
+    }
     
+    Node<int>* friendNode = graph_.neighbors(person);
+    
+    while (friendNode != nullptr) {
+        int friendVertex = *friendNode->data;
+        
+        Node<int>* friendOfFriend = graph_.neighbors(friendVertex);
+
+        while (friendOfFriend != nullptr) {
+            int candidate = *friendOfFriend->data;
+            
+            mutual[candidate]++;
+
+            friendOfFriend = friendOfFriend->next;
+        }
+        
+        friendNode = friendNode->next;
+    }
+
+    std::cout << "Friend suggestions for " << name << ":" << std::endl;
+
+    int suggestionCount = 0;
+
+    for (int v = 0; v < n; v++) {
+        if (v != person && mutual[v] > 0 && !graph_.hasEdge(person, v)) {
+            std::cout << "  " << people_[v]->getName() << " (" << mutual[v] << " mutual)" << std::endl;
+            suggestionCount++;
+        }
+    }
+
+    if (suggestionCount == 0) { std::cout << "  (none)" << std::endl; }
+
+    delete[] mutual;
 }
 
 // ===================== GROUPS =====================
