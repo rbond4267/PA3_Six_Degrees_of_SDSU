@@ -204,6 +204,62 @@ void Network::bfs(int start, int* parent, int* dist) const {
 //       Path: <a> -> <name> -> ... -> <b>
 //   Hint: parent[] walks the path BACKWARD, from b to a.
 void Network::degreesOfSeparation(const std::string& a, const std::string& b) const {
+    int person1 = indexOf(a);
+    int person2 = indexOf(b);
+    
+    if (person1 == -1) {
+        std::cout << "Error: " << a << " is not in the network." << std::endl;
+        return;
+    }
+    
+    if (person2 == -1) {
+        std::cout << "Error: " << b << " is not in the network." << std::endl;
+        return;
+    }
+    
+    if (person1 == person2) {
+        std::cout << "That is the same person." << std::endl;
+        return;
+    }
+    
+    int n = graph_.numVertices();
+    int* parent = new int[n];
+    int* dist = new int[n];
+    
+    bfs(person1, parent, dist);
+    
+    if (dist[person2] == -1) {
+        std::cout << a << " and " << b << " are not connected." << std::endl;
+
+        delete[] parent;
+        delete[] dist;
+        return;
+    }
+    
+    int* path = new int[n];
+    int pathSize = 0;
+    
+    int currPerson = person2;
+    while (currPerson != -1) {
+        path[pathSize] = currPerson;
+        pathSize++;
+        currPerson = parent[currPerson];
+    }
+    
+    std::cout << "Degrees of separation: " << dist[person2] << std::endl;
+    std::cout << "Path: ";
+    for (int i = pathSize - 1; i >= 0; i--) {
+        if (i < pathSize - 1) {
+            std::cout << " -> ";
+        }
+
+        std::cout << people_[path[i]]->getName();
+    }
+    std::cout << std::endl;
+    
+    delete[] path;
+    delete[] parent;
+    delete[] dist;
 }
 
 // TODO 11: suggest new friends for name: friends of friends who are not
@@ -218,6 +274,14 @@ void Network::degreesOfSeparation(const std::string& a, const std::string& b) co
 //     If there are none, print:
 //         (none)
 void Network::suggestFriends(const std::string& name) const {
+    int person = indexOf(name);
+    
+    if (indexOf(name) == -1 ) {
+        std::cout << "Error: " << name << " is not in the network." << std::endl;
+        return;
+    }
+    
+    
 }
 
 // ===================== GROUPS =====================
