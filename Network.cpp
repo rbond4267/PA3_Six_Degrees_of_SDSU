@@ -367,7 +367,7 @@ void Network::friendGroups() const {
         }
     }
     
-    std::cout << "Groups: " << groupCount << std::endl;
+    std::cout << "Friend groups: " << groupCount << std::endl;
     
     for (int g = 1; g <= groupCount; g++) {
         int size = 0;
@@ -379,7 +379,8 @@ void Network::friendGroups() const {
         }
         
         bool firstName = true;
-
+        
+        std::cout << "Group " << g << " (" << size << "): ";
         for (int v = 0; v < n; v++) {
             if (group[v] == g) {
                 if (!firstName) {
