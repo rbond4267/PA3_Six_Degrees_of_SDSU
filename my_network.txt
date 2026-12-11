@@ -13,4 +13,23 @@ PERSON Kieran 6'11" basketball player who loves extreme caving
 PERSON Page Breathes out Star Trek references all the time but hates her job as an aerospace engineer
 PERSON George Loves restoring old projectors and radios and recently moved to Pitcairn Island
 PERSON Hailey She makes art, but only draws gnomes, many varieties, but only gnomes
+PERSON Luke Blew up the Death Star
 
+FRIENDS James Stacy
+FRIENDS James Harry
+FRIENDS Stacy Harry
+FRIENDS Stacy Steven
+FRIENDS Steven Becky
+
+FRIENDS Garry Max
+FRIENDS Max Jasmine
+FRIENDS Max Wilma
+FRIENDS Jasmine Kieran
+FRIENDS Kieran Wilma
+
+FRIENDS Andy Page
+FRIENDS Page George
+FRIENDS George Hailey
+FRIENDS Hailey Jackson
+FRIENDS Jackson Andy
+FRIENDS Luke Page
