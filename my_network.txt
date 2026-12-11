@@ -1,1 +1,16 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+PERSON James Knows all the best clubs and has been arrested 13 times
+PERSON Stacy Police officer who is actively trying to incarcerate James again
+PERSON Steven Professional break-dancer and spiritual guru
+PERSON Becky Goes out with her friends but only on Tuesday mornings
+PERSON Harry Reverse-robs people downtown wearing a ski mask
+PERSON Wilma Sleeps in the day and works at night and by work she means playing video games
+PERSON Garry Designs missile systems but cannot pronounce the word "hyperbole" correctly
+PERSON Max Probably drinks too much Red Bull and is trying out for the Red Bull motocross team
+PERSON Jasmine Loves hiking and is currently training to free-summit Mt. Everest
+PERSON Andy Hates when other people chew with their mouth open in public but obsessively watches mukbang videos
+PERSON Jackson Plays in a death metal band and loves to volunteer at the local preschool
+PERSON Kieran 6'11" basketball player who loves extreme caving
+PERSON Page Breathes out Star Trek references all the time but hates her job as an aerospace engineer
+PERSON George Loves restoring old projectors and radios and recently moved to Pitcairn Island
+PERSON Hailey She makes art, but only draws gnomes, many varieties, but only gnomes
+
