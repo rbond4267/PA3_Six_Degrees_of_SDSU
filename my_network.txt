@@ -17,7 +17,6 @@ PERSON Luke Blew up the Death Star
 
 FRIENDS James Stacy
 FRIENDS James Harry
-FRIENDS Stacy Harry
 FRIENDS Stacy Steven
 FRIENDS Steven Becky
 
